@@ -982,6 +982,24 @@ li + li {
   border-radius: var(--radius-sm);
 }
 
+.detail-person {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.contact-avatar {
+  width: 68px;
+  height: 68px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 2px solid var(--border-warm);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
 .detail-meta {
   display: flex;
   flex-direction: column;
