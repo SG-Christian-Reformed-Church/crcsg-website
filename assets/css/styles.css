@@ -1284,7 +1284,16 @@ li + li {
   .solas-grid,
   .leadership-grid,
   .elder-list {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .split-grid > *,
+  .cards-grid > * {
+    min-width: 0;
+  }
+
+  .card a {
+    overflow-wrap: anywhere;
   }
 
   .quick-bar-wrap {
@@ -1298,7 +1307,14 @@ li + li {
 
 @media (max-width: 600px) {
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .map-frame,
+  .map-frame iframe {
+    min-height: 280px;
+    height: 280px;
+    aspect-ratio: auto;
   }
 
   .pdf-frame,
