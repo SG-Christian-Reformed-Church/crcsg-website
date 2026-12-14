@@ -15,6 +15,7 @@
 window.CRCSG_CONFIG = {
   // Church Identity
   churchName: "South Gippsland Christian Reformed Church",
+  legalName: "Christian Reformed Church of South Gippsland",
   shortName: "SGCRC",
   tagline: "...reaching the lost for Christ.",
   abn: "52 849 453 668",
